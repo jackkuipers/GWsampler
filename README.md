@@ -6,7 +6,7 @@ R scripts reproducing the numerical results of the note. Each script runs from t
 ## Requirements
 
 - R (>= 4.1)
-- BDgraph with the exact sampler, `rgwish(sampler = "exact")`, i.e. a version after 2.75
+- BDgraph >= 2.76 with the exact sampler, `rgwish(sampler = "exact")`
 - GWnorm >= 1.1.0
 - igraph
 
